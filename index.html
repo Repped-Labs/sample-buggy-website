@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BuggyMart - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.hml">Contact</a>  <!-- BUG: missing 't' in .html -->
+  </nav>
+
+  <header>
+    <h1>Welcome to BuggyMart!</h1>
+    <p>Your one-stop shop for <span id="tagline"></span></p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Today's Special Offer</h2>
+      <p>Get <strong id="discount"></strong>% off your order!</p>
+      <button onclick="applyDiscount()">Apply Discount</button>
+      <p id="discount-msg"></p>
+    </section>
+
+    <section class="counter">
+      <h2>Visitor Counter</h2>
+      <p>You are visitor number: <span id="visitor-num"></span></p>
+    </section>
+
+    <section class="newsletter">
+      <h2>Subscribe to Our Newsletter</h2>
+      <input type="text" id="email-input" placeholder="Enter your email" />
+      <button onclick="subscribe()">Subscribe</button>
+      <p id="sub-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 BuggyMart. All rights reservd.</p>  <!-- BUG: typo "reservd" -->
+  </footer>
+
+  <script src="home.js"></script>
+</body>
+</html>
